@@ -1,0 +1,12 @@
+django>=6.1
+djangorestframework>=3.16
+django-cors-headers>=4.9
+djangorestframework-simplejwt>=5.5
+channels>=4.3
+channels-redis>=4.3
+celery>=5.5
+redis>=6.0
+psycopg[binary]>=3.2
+pgvector>=0.4
+drf-spectacular>=0.28
+python-dotenv>=1.0

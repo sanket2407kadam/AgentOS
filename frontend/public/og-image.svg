@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d0e17"/>
+      <stop offset="1" stop-color="#1b1c38"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#776df0"/>
+      <stop offset="1" stop-color="#a89fff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="100" r="260" fill="#7b72e8" opacity=".12"/>
+  <rect x="90" y="100" width="72" height="72" rx="20" fill="url(#brand)"/>
+  <path d="M112 137h14l9-29 15 58 12-29h14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="185" y="154" fill="#f4f4f8" font-family="Arial,sans-serif" font-size="58" font-weight="700">AgentOS</text>
+  <text x="90" y="300" fill="#f4f4f8" font-family="Arial,sans-serif" font-size="64" font-weight="700">AI agents that get work done.</text>
+  <text x="90" y="370" fill="#aeb0c2" font-family="Arial,sans-serif" font-size="30">Automate tasks, orchestrate workflows, and keep humans in control.</text>
+</svg>
